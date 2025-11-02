@@ -1,0 +1,313 @@
+.welcome-section {
+    padding: 60px 20px;
+}
+
+.welcome-img {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.welcome-img:hover {
+    transform: scale(1.03);
+}
+
+.welcome-section h1 {
+    color: #ffffff;
+    font-weight: 700;
+    margin-top: 20px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+.welcome-section p {
+    color: #ddd;
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+
+
+
+/* 🌤️ Hero Section Styling */
+.hero-section {
+  position: relative;
+  background: url("https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  height: 400px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.hero-section .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content h1, .hero-content p {
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+.hero-content .btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-content .btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.4);
+}
+
+
+
+
+/* === Weather Card Highlight === */
+.card.shadow-lg {
+    background: linear-gradient(135deg, #1e3c72, #2a5298); /* dark blue gradient */
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none !important;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Glow and Elevate on Hover */
+.card.shadow-lg:hover {
+    transform: scale(1.05);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(0, 180, 255, 0.8);
+}
+
+/* Card Title */
+.card-title {
+    color: #fff !important;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+    font-weight: 700;
+}
+
+/* Weather Description */
+.text-muted {
+    color: #e0e0e0 !important;
+    font-style: italic;
+    text-shadow: 0px 0px 4px rgba(0,0,0,0.4);
+}
+
+/* Temp, Humidity, Time Block */
+.d-flex.justify-content-around.my-3 {
+    background: rgba(0, 200, 255, 0.2);
+    padding: 15px 10px;
+    border-radius: 15px;
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(0, 200, 255, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect on stats */
+.d-flex.justify-content-around.my-3:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(0, 200, 255, 0.8);
+}
+
+/* Speak Button */
+.btn-secondary.speak-btn {
+    background: #ffffff30;
+    color: #fff;
+    border: 1px solid #00c6ff;
+    transition: 0.3s;
+}
+
+.btn-secondary.speak-btn:hover {
+    background: #ffffff60;
+    color: #000;
+    transform: scale(1.05);
+    border-color: #00f2fe;
+}
+
+/* Alerts */
+.alert {
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* Remove Button */
+.btn-danger {
+    transition: 0.3s;
+}
+.btn-danger:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255,0,0,0.5);
+}
+
+
+
+
+/* Weather News Section */
+.card h3 {
+    font-weight: bold;
+    color: #007bff; /* Bootstrap blue */
+}
+
+.list-group-item {
+    border: none; /* remove default border */
+    border-bottom: 1px solid #ddd; /* cleaner divider */
+    transition: 0.3s;
+}
+
+.list-group-item:hover {
+    background-color: #85b6da; /* light blue hover */
+    transform: translateX(3px);
+}
+
+.list-group-item h5 {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.list-group-item p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.card {
+    transition: transform 0.2s ease-in-out;
+}
+.card:hover {
+    transform: scale(1.03);
+}
+
+
+/* 🌦 Highlighted Weather Stats */
+.weather-stats {
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.weather-stats .stat-item {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    padding: 10px 18px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.weather-stats .stat-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+
+
+/* --------------------------
+   Rich footer styles
+   Add to static/app.css
+   -------------------------- */
+.site-footer {
+  background: linear-gradient(180deg,#0f2940 0%, #153f63 100%);
+  color: #e8f0f8;
+  padding: 40px 0 0;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.45;
+}
+
+.footer-grid{
+    display: flex;
+    gap:30px;
+    justify-content: space-between;
+    align-items: flex-start;
+     flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 30px;
+}
+  /* columns */
+.footer-col {
+  flex: 1 1 240px;
+  min-width: 220px;
+}
+
+
+
+.footer-col h5 {
+  color: #fff;
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  margin: 6px 0;
+  font-size: 0.95rem;
+  color: #d3e7fb;
+}
+
+/* link styles */
+.link {
+  color: #cfe7ff;
+  text-decoration: none;
+}
+.link:hover { text-decoration: underline; color: #fff; }
+
+/* app-items & CTA */
+.app-links .app-item { font-size: .95rem; color: #dbefff; }
+.footer-cta {
+  display: inline-block;
+  margin-top: 8px;
+  color: #002b5c;
+  background: #fcefa6;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.footer-cta:hover { opacity: .95; }
+
+/* contact column */
+.footer-contact address {
+  font-style: normal;
+  color: #dfeffc;
+  font-size: 0.95rem;
+}
+
+/* footer bottom */
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.06);
+  margin-top: 16px;
+  padding: 16px 0 30px;
+  background: linear-gradient(180deg, rgba(0,0,0,0.04), transparent);
+}
+.footer-bottom-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  color: #cfe7ff;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .footer-grid { gap: 18px; }
+  .footer-bottom-inner { flex-direction: column; text-align: center; }
+  .footer-bottom-inner .footer-links { margin-top: 8px; }
+}
+
+
+
+
+
